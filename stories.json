@@ -1,0 +1,367 @@
+{
+  "cutoff": "12:00 UTC / 19:00 WIB, 29 November 2026",
+  "date": "Sunday, 29 November 2026",
+  "dropped_date": [
+    {
+      "reason": "Report released Friday 27 Nov; Sunday items are follow-up",
+      "story": "WHO measles report (72,000 deaths, historic low)"
+    },
+    {
+      "reason": "Fired Saturday night 28 Nov (AP/NBC)",
+      "story": "Wizards fire coach Brian Keefe"
+    },
+    {
+      "reason": "Floods 27-28 Nov, reported 28 Nov; 34 deaths cumulative since August",
+      "story": "El Niño floods, Peru/Ecuador (34 deaths)"
+    },
+    {
+      "reason": "Launched Friday 27 Nov",
+      "story": "Uganda mRNA Ebola vaccine trial launch"
+    },
+    {
+      "reason": "Saturday 28 Nov; the race is Sunday, qualifying is not",
+      "story": "F1 Qatar GP qualifying (Russell pole)"
+    },
+    {
+      "reason": "Saturday 28 Nov; only Beijing's Sunday response is 29 Nov news",
+      "story": "Taiwan local elections + nuclear referendum"
+    },
+    {
+      "reason": "Saturday 28 Nov",
+      "story": "Victoria state election"
+    },
+    {
+      "reason": "Saturday 28 Nov",
+      "story": "Kunar school blast"
+    },
+    {
+      "reason": "Saturday 28 Nov",
+      "story": "Macy's parade do-over"
+    },
+    {
+      "reason": "Saturday 28 Nov",
+      "story": "Mike Love dies at 85"
+    },
+    {
+      "reason": "Saturday 28 Nov",
+      "story": "UK DWP cyberattack confirmation"
+    },
+    {
+      "reason": "Opens Monday 30 Nov; 29 Nov items are previews",
+      "story": "Duterte ICC trial"
+    },
+    {
+      "story": "Manhattan Beach 5.0 quake",
+      "reason": "Main quake Saturday 28 Nov 9:30am PT; Sunday aftershocks (100+) are follow-up only"
+    },
+    {
+      "story": "College Board breach disclosure",
+      "reason": "Disclosed Friday 27 Nov; Sunday security-update refresh only"
+    },
+    {
+      "story": "Peru Mi-17 helicopter crash (8 dead)",
+      "reason": "Crashed Thursday night 26 Nov; wreck found/confirmed Friday 27 Nov"
+    },
+    {
+      "story": "US Air Force Cloud One breach",
+      "reason": "Reuters exclusive Friday 27 Nov; intrusion discovered within past month during upgrade (only listed as further reading in Nov 29 Reuters podcast)"
+    },
+    {
+      "story": "Estonia-Russia border closure",
+      "reason": "Announced 15 Nov; closure takes effect 1 Dec; arson attempt 14 Nov"
+    },
+    {
+      "story": "Georgia pro-EU rally in Tbilisi",
+      "reason": "Saturday 28 Nov evening (tens of thousands; 2nd anniversary of EU talks freeze)"
+    },
+    {
+      "story": "ITLOS rejects Argentina Falklands oil bid",
+      "reason": "Ruling Saturday 28 Nov (18-3 vote, Sea Lion project)"
+    }
+  ],
+  "grid": [
+    {
+      "deck": "Russia claims 1,017 drones downed; 140 fired at Ukraine.",
+      "headline": "Ukraine drone battle kills six",
+      "region": "UKRAINE",
+      "sources": "AP via WKMG; Al Jazeera; h.ua"
+    },
+    {
+      "deck": "Eisenkot rebuffs rotation deal; no more meetings set.",
+      "headline": "Netanyahu unity talks collapse",
+      "region": "ISRAEL",
+      "sources": "AP via Netscape; CNN; The Times"
+    },
+    {
+      "deck": "54.3% back sales to 36 partners; Ukraine still barred.",
+      "headline": "Swiss ease arms export rules",
+      "region": "SWITZERLAND",
+      "sources": "Reuters; BBC; AP"
+    },
+    {
+      "deck": "All Saudi Red Sea ports targeted after Ras Isa row.",
+      "headline": "Houthis threaten Jeddah port",
+      "region": "YEMEN",
+      "sources": "Reuters (Houthi threat; coalition evacuation call)"
+    },
+    {
+      "deck": "Stabilisation force to enter Gaza to disarm Hamas.",
+      "headline": "Israel approves Gaza force pilot",
+      "region": "GAZA",
+      "sources": "Reuters; AAP; Al Jazeera"
+    },
+    {
+      "deck": "Beijing answers Taiwan vote; Taipei urges dialogue.",
+      "headline": "China: reunification unstoppable",
+      "region": "CHINA",
+      "sources": "Reuters; BusinessWorld; Taiwan News"
+    },
+    {
+      "deck": "First Pakistani in orbit returns after five days.",
+      "headline": "Shenzhou-23 heads home",
+      "region": "SPACE",
+      "sources": "Reuters; Xinhua"
+    },
+    {
+      "headline": "Ebola deaths pass 6,000",
+      "deck": "DR Congo toll 6,025; 12,254 cases in eight provinces.",
+      "region": "DR CONGO",
+      "sources": "Reuters (govt data, reported 29 Nov); Channel Africa; UANWorld (bulletin pub. 29 Nov)"
+    },
+    {
+      "deck": "Timber's late leveller keeps Arsenal six clear.",
+      "headline": "Arsenal 2-2 Man City",
+      "region": "ENGLAND",
+      "sources": "AP via Netscape; AFP/NAMPA; sportradar"
+    },
+    {
+      "headline": "Italy win fourth Davis Cup",
+      "deck": "Musetti stars as hosts beat Spain 2-1 in Bologna.",
+      "region": "ITALY",
+      "sources": "Reuters; ATP Tour; The Times"
+    },
+    {
+      "deck": "Jurel's 88 in vain; Conway 51 at stumps, day three.",
+      "headline": "NZ lead India by 243",
+      "region": "NEW ZEALAND",
+      "sources": "ESPNcricinfo; CricketWorld; CricTracker"
+    },
+    {
+      "headline": "Sudan strikes kill 14",
+      "deck": "Drones hit market vehicle, restaurant in Kordofan.",
+      "region": "SUDAN",
+      "sources": "AFP via Arab News; Radio Dabanga; Sudan Times (SAF blamed; army denies; unverified)"
+    },
+    {
+      "headline": "Bangladesh clashes kill two",
+      "deck": "Awami League vs BNP over Hasina return plan.",
+      "region": "BANGLADESH",
+      "sources": "Al Jazeera + AFP (pub. 29 Nov); Finwire"
+    },
+    {
+      "headline": "Gagauzia elects pro-EU leader",
+      "deck": "Stoianoglo takes 58.7% in Moldova region vote",
+      "region": "MOLDOVA",
+      "sources": [
+        "Reuters (CHISINAU, Nov 29) — voters in Moldova's pro-Russian Gagauzia elected Alexandr Stoianoglo as bashkan; 58.71% vs 41.29% for Fiodor Gagauz",
+        "Moldova Live — Stoianoglo wins Gagauzia bashkan election with 58.71% of the vote; 24,861 votes vs 17,485",
+        "EUalive — Stoianoglo wins runoff, pledging support for Moldova's EU bid; runoff on 29 November"
+      ],
+      "date_note": "Runoff held and reported Sunday 29 Nov 2026 (Reuters filed 12:48 PM Nov 29)"
+    },
+    {
+      "headline": "Myanmar strikes kill about 50",
+      "deck": "Weekend toll rises as bodies counted; wedding, market hit.",
+      "region": "MYANMAR",
+      "sources": "AFP; Reuters; AP (toll confirmed Sunday 29 Nov; strikes Saturday)"
+    },
+    {
+      "deck": "Storms threaten final Thanksgiving travel wave.",
+      "headline": "63m Americans under alerts",
+      "region": "USA",
+      "sources": "CBS via Augerton; Reuters"
+    },
+    {
+      "deck": "Ambush in Kohlu; no group claims attack.",
+      "headline": "Gunmen kill 11 miners in Pakistan",
+      "region": "PAKISTAN",
+      "sources": "Reuters; AP via Netscape; The News"
+    },
+    {
+      "headline": "US destroys Iran mine drone",
+      "deck": "CENTCOM strike in Hormuz before any mines laid.",
+      "region": "IRAN",
+      "sources": "CENTCOM via DVIDS (strike Nov 29); Washington Examiner; ANI"
+    },
+    {
+      "headline": "Rwanda launches HIV jab",
+      "deck": "Twice-yearly lenacapavir free at 14 centres from Dec 1.",
+      "region": "RWANDA",
+      "sources": "Iwacu Press; Umunota; Sahara Wire (official launch Sun 29 Nov, BK Arena)"
+    },
+    {
+      "headline": "Prabowo: 'He wanted to kill me'",
+      "deck": "President accuses ex-police chief Listyo Sigit of treason plot; no evidence offered.",
+      "region": "INDONESIA",
+      "sources": "Reuters (speech late Sunday; 'He tried to kill me'); AP via Apprise; Kompas TV"
+    },
+    {
+      "deck": "Turnout over 80%; voters wade flooded streets.",
+      "headline": "Ecuador votes amid floods",
+      "region": "ECUADOR",
+      "sources": "CNE via razonysaber; IDEA; AS/COA"
+    },
+    {
+      "deck": "40 points, 10 rebounds, 7 blocks in 126-105 win.",
+      "headline": "Wembanyama's 40 powers Spurs",
+      "region": "USA",
+      "sources": "TSN; sportradar; LineSmart"
+    },
+    {
+      "headline": "Warriors stun Clippers 105-103",
+      "deck": "Santos buzzer-beater caps 16-point comeback.",
+      "region": "USA",
+      "sources": "Reuters; ESPN; Sportsnet"
+    },
+    {
+      "deck": "Win first Nations Championship title.",
+      "headline": "France beat Springboks 40-34",
+      "region": "FRANCE",
+      "sources": "Reuters; Twickenham final"
+    }
+  ],
+  "heroes": [
+    {
+      "art": "ballot",
+      "deck": "PP 132 seats, Vox 52: a 184-seat majority ends eight years of Socialist rule.",
+      "headline": "Spain swings right as Sánchez concedes",
+      "kicker": "SPAIN DECIDES",
+      "sources": "AP (PP 132, PSOE 116, Vox 52; +2 UPN = 186 right bloc); Reuters; The Times (134 incl. UPN)"
+    },
+    {
+      "art": "troops",
+      "deck": "Army says troops deployed after Houthi attacks; Houthis threaten Jeddah port.",
+      "headline": "Pakistan sends troops to defend Saudi Arabia",
+      "kicker": "GULF ESCALATION",
+      "sources": "Reuters (army statement Sunday; deployment Saturday; Mecca Alliance); AP/Augerton corroboration"
+    },
+    {
+      "art": "racecar",
+      "deck": "Champion takes his 10th win by 31.5s; Verstappen seals second in the standings.",
+      "headline": "Antonelli wins in Qatar as debris ruins Russell",
+      "kicker": "QATAR GRAND PRIX",
+      "sources": "Reuters; Formula1.com; grandprix.com; the-race.com"
+    }
+  ],
+  "masthead": "THE DAILY GLOBE",
+  "numbers": [
+    {
+      "value": "184",
+      "label": "PP+Vox seats in Spain"
+    },
+    {
+      "label": "drones Russia claims downed",
+      "value": "1,017"
+    },
+    {
+      "label": "Swiss Yes on arms exports",
+      "value": "54.3%"
+    },
+    {
+      "label": "Spain turnout, best since 1982",
+      "value": "79.5%"
+    },
+    {
+      "label": "NZ's lead over India, runs",
+      "value": "243"
+    },
+    {
+      "label": "Americans under weather alerts",
+      "value": "63M"
+    }
+  ],
+  "pending_verification": [],
+  "pins": [
+    {
+      "label": "Madrid",
+      "lat": 40.4,
+      "lon": -3.7
+    },
+    {
+      "label": "Riyadh",
+      "lat": 24.7,
+      "lon": 46.7
+    },
+    {
+      "label": "Doha",
+      "lat": 25.3,
+      "lon": 51.5
+    },
+    {
+      "label": "Kyiv",
+      "lat": 50.5,
+      "lon": 30.5
+    },
+    {
+      "label": "Bern",
+      "lat": 46.9,
+      "lon": 7.4
+    },
+    {
+      "label": "Taipei",
+      "lat": 25.0,
+      "lon": 121.6
+    },
+    {
+      "label": "Christchurch",
+      "lat": -43.5,
+      "lon": 172.6
+    },
+    {
+      "label": "Quito",
+      "lat": -0.2,
+      "lon": -78.5
+    },
+    {
+      "label": "Jakarta",
+      "lat": -6.2,
+      "lon": 106.8
+    },
+    {
+      "label": "Comrat",
+      "lat": 46.3,
+      "lon": 28.7
+    }
+  ],
+  "pins_dropped_by_geometry": [],
+  "timeline": [
+    {
+      "text": "NZ 133/3 at stumps, lead India by 243",
+      "time": "05:00"
+    },
+    {
+      "text": "Swiss polls close; arms-export Yes leads",
+      "time": "11:00"
+    },
+    {
+      "text": "Shenzhou-23 undocks, heads home",
+      "time": "15:42"
+    },
+    {
+      "text": "Arsenal v Man City kick off in London",
+      "time": "16:30"
+    },
+    {
+      "text": "Spain polls close on the mainland",
+      "time": "19:00"
+    },
+    {
+      "text": "Spain count begins; PP+Vox lead",
+      "time": "20:00"
+    },
+    {
+      "text": "Ecuador voting ends; turnout over 80%",
+      "time": "22:00"
+    }
+  ]
+}
